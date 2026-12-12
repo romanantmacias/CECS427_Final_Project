@@ -109,10 +109,15 @@ Dijkstra repeatedly settles the unsettled node with the smallest known distance 
 ## Team
 
 | Elias Acevado | README, app.py, report | Evaluation and Improvements |
+
 | Bao Nguyenphuoc | presentation slides, build_map.py | Problem Statement |
+
 | Mobin Achakzad | routing.py, presentation slides | Algorithm |
+
 | Hill Vaghasiya | visualization.py, report | |
+
 | Francisco Sesmas | tests, routing.py |  |
+
 | Roman Macias | app.py, report | Working Demo and Results |
 
 ## Credits
