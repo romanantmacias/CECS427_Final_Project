@@ -115,5 +115,3 @@ with st.expander("How it works and credits"):
     st.write("Street data © OpenStreetMap contributors (ODbL), downloaded once with OSMnx "
              "by build_map.py. All roads are treated as two-way.")
     st.markdown("[NetworkX Dijkstra](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.single_source_dijkstra.html) · [OSMnx](https://osmnx.readthedocs.io/) · [OpenStreetMap](https://www.openstreetmap.org/copyright) · [Streamlit](https://docs.streamlit.io/) · [Plotly](https://plotly.com/python/tile-map-layers/)")
-    st.write("Code and draft materials were generated with AI assistance "
-             "(OpenAI Codex, then Claude). Team names and actual contributions still need to be filled in.")
