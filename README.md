@@ -107,18 +107,42 @@ Dijkstra repeatedly settles the unsettled node with the smallest known distance 
 - Street data is only as accurate and current as OpenStreetMap.
 
 ## Team
+  
+**Elias Acevado**           
 
-| Elias Acevado | README, app.py, report | Evaluation and Improvements |
+Project Contribution: README, app.py, report             
 
-| Bao Nguyenphuoc | presentation slides, build_map.py | Problem Statement |
+Presentation Contribution: Evaluation and Improvements 
 
-| Mobin Achakzad | routing.py, presentation slides | Algorithm |
+**Bao Nguyenphuoc**
 
-| Hill Vaghasiya | visualization.py, report | |
+Project Contribution: presentation slides, build_map.py    
 
-| Francisco Sesmas | tests, routing.py |  |
+Presentation Contribution: Problem Statement 
 
-| Roman Macias | app.py, report | Working Demo and Results |
+**Mobin Achakzad**          
+
+Project Contribution: routing.py, presentation slides      
+
+Presentation Contribution: Algorithm 
+
+**Hill Vaghasiya**          
+
+Project Contribution: visualization.py, report             
+
+Presentation Contribution: Network Perspective
+
+**Francisco Sesmas**       
+
+Project Contribution: tests, routing.py  
+
+Presentation Contribution: CECS 427 Concepts
+
+**Roman Macias**            
+
+Project Contribution: app.py, report
+
+Presentation Contribution: Working Demo and Results 
 
 ## Credits
 
